@@ -1,0 +1,27 @@
+.semester-list {
+    list-style-type: none;
+    color: #b7279d;
+}
+
+.semester {
+    background-color: #f2f1bd;
+    border-width: 4px;
+    border-style: solid;
+    border-color: #222;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.semester-name {
+    font-family: sans-serif;
+    font-weight: normal;
+    margin: 0;
+    margin-bottom: 30;
+    border-bottom-width: 4px;
+    border-bottom-style: dotted;
+    border-bottom-color: #3e62da;
+}
+
+.courses {
+    background-color: #f6dfe7;
+}
